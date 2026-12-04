@@ -11,12 +11,12 @@ interface Site {
 }
 
 const SITES: Site[] = [
-  { slug: 'mhaibaraai-cn', url: 'https://mhaibaraai.cn' },
-  { slug: 'movk-core', url: 'https://core.mhaibaraai.cn' },
-  { slug: 'movk-nuxt', url: 'https://nuxt.mhaibaraai.cn' },
-  { slug: 'movk-maplibre', url: 'https://maplibre.mhaibaraai.cn' },
-  { slug: 'movk-sigma', url: 'https://sigma.mhaibaraai.cn' },
-  { slug: 'movk-nuxt-docs', url: 'https://docs.mhaibaraai.cn' }
+  { slug: 'mhaibaraai-cn', url: 'https://mhaibaraai.me' },
+  { slug: 'movk-core', url: 'https://core.mhaibaraai.me' },
+  { slug: 'movk-nuxt', url: 'https://nuxt.mhaibaraai.me' },
+  { slug: 'movk-maplibre', url: 'https://maplibre.mhaibaraai.me' },
+  { slug: 'movk-sigma', url: 'https://sigma.mhaibaraai.me' },
+  { slug: 'movk-nuxt-docs', url: 'https://docs.mhaibaraai.me' }
 ]
 
 const TEMPLATES_DIR = fileURLToPath(new URL('../../docs/public/assets/templates/', import.meta.url))

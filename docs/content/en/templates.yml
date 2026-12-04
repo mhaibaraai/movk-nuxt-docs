@@ -14,7 +14,7 @@ hero:
       target: _blank
       icon: i-lucide-star
 items:
-  - title: mhaibaraai.cn
+  - title: mhaibaraai.me
     description: A personal tech blog and knowledge base covering frontend engineering, the Nuxt ecosystem and day-to-day notes.
     features:
       - title: Technical Blog
@@ -23,7 +23,7 @@ items:
         icon: i-lucide-library
     links:
       - label: Visit site
-        to: https://mhaibaraai.cn
+        to: https://mhaibaraai.me
         target: _blank
   - title: '@movk/core'
     description: A library of Vue.js utilities and composables, documented with a full API reference and examples.
@@ -34,7 +34,7 @@ items:
         icon: i-lucide-package
     links:
       - label: Visit site
-        to: https://core.mhaibaraai.cn
+        to: https://core.mhaibaraai.me
         target: _blank
   - title: '@movk/nuxt'
     description: A modular Nuxt 4 engineering toolkit with schema-driven forms, UI components, and utilities.
@@ -47,7 +47,7 @@ items:
         icon: i-lucide-wrench
     links:
       - label: Visit site
-        to: https://nuxt.mhaibaraai.cn
+        to: https://nuxt.mhaibaraai.me
         target: _blank
   - title: '@movk/maplibre'
     description: A declarative MapLibre GL wrapper with no access token required, built-in 3D buildings, animated effects, drawing and multi-CRS support.
@@ -60,7 +60,7 @@ items:
         icon: i-lucide-map
     links:
       - label: Visit site
-        to: https://maplibre.mhaibaraai.cn
+        to: https://maplibre.mhaibaraai.me
         target: _blank
   - title: '@movk/sigma'
     description: A Nuxt module for knowledge graph visualization on sigma v4, covering rendering, interaction, layout and analysis for graphs with 1000+ nodes.
@@ -71,5 +71,5 @@ items:
         icon: i-lucide-chart-scatter
     links:
       - label: Visit site
-        to: https://sigma.mhaibaraai.cn
+        to: https://sigma.mhaibaraai.me
         target: _blank

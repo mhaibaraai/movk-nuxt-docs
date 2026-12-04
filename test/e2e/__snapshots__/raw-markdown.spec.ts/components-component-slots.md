@@ -1,7 +1,7 @@
 ---
 title: "ComponentSlots"
 description: "用 `:component-slots` 根据 `defineSlots` 展示插槽名称、参数类型和说明。"
-canonical_url: "https://docs.mhaibaraai.cn/docs/components/component-slots"
+canonical_url: "https://docs.mhaibaraai.me/docs/components/component-slots"
 ---
 # ComponentSlots
 
@@ -78,4 +78,4 @@ See commit history for [layer/modules/component-docs/runtime/components/Componen
 
 ## Sitemap
 
-See the full [sitemap](https://docs.mhaibaraai.cn/sitemap.md) for all pages.
+See the full [sitemap](https://docs.mhaibaraai.me/sitemap.md) for all pages.

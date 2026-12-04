@@ -1,7 +1,7 @@
 ---
 title: "ComponentEmits"
 description: "用 `:component-emits` 根据 `defineEmits` 展示事件名称、参数和说明。"
-canonical_url: "https://docs.mhaibaraai.cn/docs/components/component-emits"
+canonical_url: "https://docs.mhaibaraai.me/docs/components/component-emits"
 ---
 # ComponentEmits
 
@@ -78,4 +78,4 @@ See commit history for [layer/modules/component-docs/runtime/components/Componen
 
 ## Sitemap
 
-See the full [sitemap](https://docs.mhaibaraai.cn/sitemap.md) for all pages.
+See the full [sitemap](https://docs.mhaibaraai.me/sitemap.md) for all pages.

@@ -1,7 +1,7 @@
 ---
 title: "ComponentExample"
 description: "用 `:component-example` 在文档中展示 Vue 示例的实时预览和高亮源码。"
-canonical_url: "https://docs.mhaibaraai.cn/docs/components/component-example"
+canonical_url: "https://docs.mhaibaraai.me/docs/components/component-example"
 ---
 # ComponentExample
 
@@ -104,7 +104,7 @@ options:
 
 ## 扩展示例容器
 
-在项目中新建 `app/components/content/ComponentExampleExtras.vue`，即可在每个示例容器内叠加额外 UI（主题可视化、Playground 按钮等）。layer 默认提供空实现，[ComponentCode](https://docs.mhaibaraai.cn/docs/components/component-code) 也会渲染它。
+在项目中新建 `app/components/content/ComponentExampleExtras.vue`，即可在每个示例容器内叠加额外 UI（主题可视化、Playground 按钮等）。layer 默认提供空实现，[ComponentCode](https://docs.mhaibaraai.me/docs/components/component-code) 也会渲染它。
 
 | Prop | 类型 | 说明 |
 | --- | --- | --- |
@@ -239,4 +239,4 @@ See commit history for [layer/modules/component-docs/runtime/components/Componen
 
 ## Sitemap
 
-See the full [sitemap](https://docs.mhaibaraai.cn/sitemap.md) for all pages.
+See the full [sitemap](https://docs.mhaibaraai.me/sitemap.md) for all pages.

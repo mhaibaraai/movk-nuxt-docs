@@ -66,7 +66,7 @@ export default defineNuxtConfig({
 
   $production: {
     site: {
-      url: 'https://docs.mhaibaraai.cn'
+      url: 'https://docs.mhaibaraai.me'
     },
     content: {
       database: { type: 'd1', bindingName: 'DB' }
@@ -109,8 +109,8 @@ export default defineNuxtConfig({
     head: {
       // 中文字体经 unicode-range 分包托管在 CDN，按需加载；crossorigin 需与 woff2 的 CORS 请求一致才能复用预热连接
       link: [
-        { rel: 'preconnect', href: 'https://cdn.mhaibaraai.cn', crossorigin: '' },
-        { rel: 'stylesheet', href: 'https://cdn.mhaibaraai.cn/fonts/alibaba-puhuiti.css' }
+        { rel: 'preconnect', href: 'https://cdn.mhaibaraai.me', crossorigin: '' },
+        { rel: 'stylesheet', href: 'https://cdn.mhaibaraai.me/fonts/alibaba-puhuiti.css' }
       ]
     }
   },
@@ -173,7 +173,7 @@ export default defineNuxtConfig({
   },
 
   llms: {
-    domain: 'https://docs.mhaibaraai.cn',
+    domain: 'https://docs.mhaibaraai.me',
     title: 'Movk Nuxt Docs',
     description: 'A Nuxt 4 documentation layer built on Nuxt UI and Nuxt Content, with editorial typography, search, SEO, MCP Server, llms.txt, AI Chat and automated component docs.',
     notes: [

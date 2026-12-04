@@ -20,7 +20,7 @@ const movkNuxtDocsModule: NuxtModule<ModuleOptions> = defineNuxtModule<ModuleOpt
   meta: {
     name: 'movk-nuxt-docs',
     configKey: 'movkNuxtDocs',
-    docs: 'https://docs.mhaibaraai.cn/'
+    docs: 'https://docs.mhaibaraai.me/'
   },
   // 默认值见 utils/features.ts，模块与 nuxt.config 中的内联模块共用同一份解析逻辑
   moduleDependencies(nuxt): ModuleDependencies {

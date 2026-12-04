@@ -14,7 +14,7 @@ hero:
       target: _blank
       icon: i-lucide-star
 items:
-  - title: mhaibaraai.cn
+  - title: mhaibaraai.me
     description: 个人技术博客与知识库，记录前端工程、Nuxt 生态与日常开发笔记。
     features:
       - title: 技术博客
@@ -23,7 +23,7 @@ items:
         icon: i-lucide-library
     links:
       - label: 访问站点
-        to: https://mhaibaraai.cn
+        to: https://mhaibaraai.me
         target: _blank
   - title: '@movk/core'
     description: Vue.js 实用工具与 Composables 库，文档包含完整的 API 参考与示例。
@@ -34,7 +34,7 @@ items:
         icon: i-lucide-package
     links:
       - label: 访问站点
-        to: https://core.mhaibaraai.cn
+        to: https://core.mhaibaraai.me
         target: _blank
   - title: '@movk/nuxt'
     description: Nuxt 4 模块化工程套件，提供 Schema 驱动表单、UI 组件和工具函数。
@@ -47,7 +47,7 @@ items:
         icon: i-lucide-wrench
     links:
       - label: 访问站点
-        to: https://nuxt.mhaibaraai.cn
+        to: https://nuxt.mhaibaraai.me
         target: _blank
   - title: '@movk/maplibre'
     description: 声明式 MapLibre GL 封装库，无需 access token，内置 3D 建筑、动态效果、绘制与多坐标系支持。
@@ -60,7 +60,7 @@ items:
         icon: i-lucide-map
     links:
       - label: 访问站点
-        to: https://maplibre.mhaibaraai.cn
+        to: https://maplibre.mhaibaraai.me
         target: _blank
   - title: '@movk/sigma'
     description: 基于 sigma v4 的知识图谱可视化 Nuxt 模块，覆盖渲染、交互、布局与分析，面向 1000+ 节点的大规模图谱。
@@ -71,5 +71,5 @@ items:
         icon: i-lucide-chart-scatter
     links:
       - label: 访问站点
-        to: https://sigma.mhaibaraai.cn
+        to: https://sigma.mhaibaraai.me
         target: _blank

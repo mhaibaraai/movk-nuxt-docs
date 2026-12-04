@@ -1,12 +1,12 @@
-[![Movk Nuxt Docs OG](https://docs.mhaibaraai.cn/_og/s/o_255d4693fb224207.png)](https://docs.mhaibaraai.cn/)
-[![Movk Nuxt Docs](https://docs.mhaibaraai.cn/og-image.png)](https://docs.mhaibaraai.cn/)
+[![Movk Nuxt Docs OG](https://docs.mhaibaraai.me/_og/s/o_255d4693fb224207.png)](https://docs.mhaibaraai.me/)
+[![Movk Nuxt Docs](https://docs.mhaibaraai.me/og-image.png)](https://docs.mhaibaraai.me/)
 
 [![English README](https://img.shields.io/badge/README-English-00DC82?style=flat&colorA=020420)](./README.en.md)
 
 > 基于 Nuxt 4 的现代文档主题，集成组件自动化文档、AI 聊天助手、MCP Server 和完整的开发者体验优化
 
-[![Install MCP in Cursor](https://docs.mhaibaraai.cn/mcp/badge.svg)](https://docs.mhaibaraai.cn/mcp/deeplink)
-[![Install MCP in VS Code](https://docs.mhaibaraai.cn/mcp/badge.svg?ide=vscode)](https://docs.mhaibaraai.cn/mcp/deeplink?ide=vscode)
+[![Install MCP in Cursor](https://docs.mhaibaraai.me/mcp/badge.svg)](https://docs.mhaibaraai.me/mcp/deeplink)
+[![Install MCP in VS Code](https://docs.mhaibaraai.me/mcp/badge.svg?ide=vscode)](https://docs.mhaibaraai.me/mcp/deeplink?ide=vscode)
 
 [![npm version][npm-version-src]][npm-version-href]
 [![npm downloads][npm-downloads-src]][npm-downloads-href]
@@ -15,7 +15,7 @@
 
 使用此主题可以快速构建美观、专业、智能的文档网站，内置组件文档自动生成、AI 聊天助手、MCP Server 支持、SEO 优化、暗黑模式、全文搜索等功能。
 
-- 📖 [在线文档](https://docs.mhaibaraai.cn/)
+- 📖 [在线文档](https://docs.mhaibaraai.me/)
 
 ## ✨ 特性
 
@@ -24,7 +24,7 @@
 ### 🤖 AI 增强体验
 
 <div style="padding: 40px 0; display: flex; justify-content: center;">
-<img src="https://docs.mhaibaraai.cn/screenshots/ai-chat-light.png" alt="AiChat" width="400">
+<img src="https://docs.mhaibaraai.me/screenshots/ai-chat-light.png" alt="AiChat" width="400">
 </div>
 
 - **AI 聊天助手** - 内置智能文档助手，基于 Vercel AI SDK 支持多种 LLM 模型
@@ -44,10 +44,10 @@ Agent Skills 是一种开放格式，允许 AI 代理（Claude Code、Cursor、W
 **一键安装到 AI 工具：**
 
 ```bash
-npx skills add https://docs.mhaibaraai.cn
+npx skills add https://docs.mhaibaraai.me
 ```
 
-详见 [Agent Skills 文档](https://docs.mhaibaraai.cn/docs/ai/skills)。
+详见 [Agent Skills 文档](https://docs.mhaibaraai.me/docs/ai/skills)。
 
 ### 🧩 自动化文档生成
 
@@ -239,9 +239,9 @@ D --> E
 
 **支持的图表类型：**
 - **流程图**（`flowchart`/`graph`）：用于展示流程和决策
-![Mermaid 流程图示例](https://docs.mhaibaraai.cn/mermaid/mermaid-flowchart.png)
+![Mermaid 流程图示例](https://docs.mhaibaraai.me/mermaid/mermaid-flowchart.png)
 - **时序图**（`sequenceDiagram`）：用于展示交互时序
-![Mermaid 时序图示例](https://docs.mhaibaraai.cn/mermaid/mermaid-sequence.png)
+![Mermaid 时序图示例](https://docs.mhaibaraai.me/mermaid/mermaid-sequence.png)
 - **类图**（`classDiagram`）：用于展示类关系
 - **状态图**（`stateDiagram`）：用于展示状态转换
 - **甘特图**（`gantt`）：用于展示项目时间线
@@ -287,7 +287,7 @@ export default defineNuxtConfig({
 })
 ```
 
-默认语言内容保持在 `content/` 根目录（无前缀，如 `/docs`），其余语言放入 `content/{locale}/`（带前缀，如 `/en/docs`）。开箱即用可使用官方 i18n 模板：`npx nuxi init -t gh:mhaibaraai/movk-nuxt-docs/templates/i18n my-docs`。详见 [国际化文档](https://docs.mhaibaraai.cn/docs/guide/i18n)。
+默认语言内容保持在 `content/` 根目录（无前缀，如 `/docs`），其余语言放入 `content/{locale}/`（带前缀，如 `/en/docs`）。开箱即用可使用官方 i18n 模板：`npx nuxi init -t gh:mhaibaraai/movk-nuxt-docs/templates/i18n my-docs`。详见 [国际化文档](https://docs.mhaibaraai.me/docs/guide/i18n)。
 
 ## 🛠️ 开发
 
@@ -350,7 +350,7 @@ pnpm release
 
 ## 📖 文档
 
-访问 [Movk Nuxt Docs 文档](https://docs.mhaibaraai.cn/) 了解详细的使用指南和 API 文档。
+访问 [Movk Nuxt Docs 文档](https://docs.mhaibaraai.me/) 了解详细的使用指南和 API 文档。
 
 ## 🙏 致谢
 

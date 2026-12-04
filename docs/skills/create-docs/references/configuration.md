@@ -2,8 +2,8 @@
 
 Only the options a generated docs site usually needs. Full, always up-to-date tables:
 
-- `app.config.ts`: https://docs.mhaibaraai.cn/docs/reference/app-config
-- `nuxt.config.ts`: https://docs.mhaibaraai.cn/docs/reference/nuxt-config
+- `app.config.ts`: https://docs.mhaibaraai.me/docs/reference/app-config
+- `nuxt.config.ts`: https://docs.mhaibaraai.me/docs/reference/nuxt-config
 
 `nuxt.config.ts` holds build-time module options (feature flags, AI models, i18n). `app/app.config.ts` holds runtime UI settings (header, navigation, footer, GitHub, theme).
 

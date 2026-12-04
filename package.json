@@ -8,7 +8,7 @@
     "node": "^22.22.3 || ^24.15.0 || >=26.0.0"
   },
   "license": "MIT",
-  "homepage": "https://docs.mhaibaraai.cn",
+  "homepage": "https://docs.mhaibaraai.me",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/mhaibaraai/movk-nuxt-docs.git"

@@ -64,6 +64,7 @@ jobs:
       - name: Build Cloudflare Worker
         env:
           NUXT_GITHUB_TOKEN: ${{ github.token }}
+          NODE_OPTIONS: --max-old-space-size=8192
         # 显式 bash 启用 pipefail，避免 tee 吞掉构建失败的退出码
         shell: bash
         run: pnpm run build 2>&1 | tee build.log
