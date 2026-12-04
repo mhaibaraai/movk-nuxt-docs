@@ -1,6 +1,6 @@
 export default defineAppConfig({
   header: {
-    avatar: 'https://docs.mhaibaraai.cn/avatar.png',
+    avatar: 'https://docs.mhaibaraai.me/avatar.png',
     nav: [
       { label: { 'zh-CN': '文档', 'en': 'Docs' }, to: '/docs/getting-started', activeMatch: '/docs' },
       { label: { 'zh-CN': '案例', 'en': 'Showcase' }, to: '/templates' },
@@ -52,7 +52,7 @@ export default defineAppConfig({
       links: [
         {
           icon: 'i-lucide-message-circle-code',
-          to: 'https://docs.mhaibaraai.cn/llms.txt',
+          to: 'https://docs.mhaibaraai.me/llms.txt',
           target: '_blank',
           label: 'Open LLMs'
         }
@@ -69,7 +69,7 @@ export default defineAppConfig({
       },
       {
         'icon': 'i-lucide-mail',
-        'to': 'mailto:hi@mhaibaraai.cn',
+        'to': 'mailto:hi@mhaibaraai.me',
         'target': '_blank',
         'aria-label': 'YiXuan\'s Email'
       }

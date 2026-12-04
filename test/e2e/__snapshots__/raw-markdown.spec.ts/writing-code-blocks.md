@@ -1,7 +1,7 @@
 ---
 title: "代码块"
 description: "为代码添加文件名和行高亮，并组织多文件及多包管理器示例。"
-canonical_url: "https://docs.mhaibaraai.cn/docs/writing/code-blocks"
+canonical_url: "https://docs.mhaibaraai.me/docs/writing/code-blocks"
 ---
 # 代码块
 
@@ -223,4 +223,4 @@ description: 一句话介绍这个项目。
 
 ## Sitemap
 
-See the full [sitemap](https://docs.mhaibaraai.cn/sitemap.md) for all pages.
+See the full [sitemap](https://docs.mhaibaraai.me/sitemap.md) for all pages.

@@ -1,7 +1,7 @@
 ---
 title: "ComponentProps"
 description: "用 `:component-props` 从组件元数据生成 Props 表格，展示类型、默认值和说明。"
-canonical_url: "https://docs.mhaibaraai.cn/docs/components/component-props"
+canonical_url: "https://docs.mhaibaraai.me/docs/components/component-props"
 ---
 # ComponentProps
 
@@ -181,4 +181,4 @@ See commit history for [layer/modules/component-docs/runtime/components/Componen
 
 ## Sitemap
 
-See the full [sitemap](https://docs.mhaibaraai.cn/sitemap.md) for all pages.
+See the full [sitemap](https://docs.mhaibaraai.me/sitemap.md) for all pages.

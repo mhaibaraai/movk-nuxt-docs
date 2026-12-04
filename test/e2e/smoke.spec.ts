@@ -45,7 +45,7 @@ test('双语站点地图收录各自的文档版本', async ({ request }) => {
     expect(xml).toContain(path)
     const response = await request.get(path)
     expect(response.ok()).toBe(true)
-    expect(await response.text()).toContain(`https://docs.mhaibaraai.cn${prefix}/docs/getting-started</loc>`)
+    expect(await response.text()).toContain(`https://docs.mhaibaraai.me${prefix}/docs/getting-started</loc>`)
   }
 })
 

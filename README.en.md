@@ -1,12 +1,12 @@
-[![Movk Nuxt Docs OG](https://docs.mhaibaraai.cn/_og/s/o_255d4693fb224207.png)](https://docs.mhaibaraai.cn/)
-[![Movk Nuxt Docs](https://docs.mhaibaraai.cn/og-image.png)](https://docs.mhaibaraai.cn/)
+[![Movk Nuxt Docs OG](https://docs.mhaibaraai.me/_og/s/o_255d4693fb224207.png)](https://docs.mhaibaraai.me/)
+[![Movk Nuxt Docs](https://docs.mhaibaraai.me/og-image.png)](https://docs.mhaibaraai.me/)
 
 [![中文 README](https://img.shields.io/badge/README-%E4%B8%AD%E6%96%87-00DC82?style=flat&colorA=020420)](./README.md)
 
 > A modern Nuxt 4 documentation theme with auto-generated component docs, an AI chat assistant, MCP Server, and a complete developer experience.
 
-[![Install MCP in Cursor](https://docs.mhaibaraai.cn/mcp/badge.svg)](https://docs.mhaibaraai.cn/mcp/deeplink)
-[![Install MCP in VS Code](https://docs.mhaibaraai.cn/mcp/badge.svg?ide=vscode)](https://docs.mhaibaraai.cn/mcp/deeplink?ide=vscode)
+[![Install MCP in Cursor](https://docs.mhaibaraai.me/mcp/badge.svg)](https://docs.mhaibaraai.me/mcp/deeplink)
+[![Install MCP in VS Code](https://docs.mhaibaraai.me/mcp/badge.svg?ide=vscode)](https://docs.mhaibaraai.me/mcp/deeplink?ide=vscode)
 
 [![npm version][npm-version-src]][npm-version-href]
 [![npm downloads][npm-downloads-src]][npm-downloads-href]
@@ -15,7 +15,7 @@
 
 Use this theme to quickly build polished, professional, and intelligent documentation sites. It includes auto-generated component docs, an AI chat assistant, MCP Server support, SEO optimization, dark mode, full-text search, and more.
 
-- 📖 [Online documentation](https://docs.mhaibaraai.cn/)
+- 📖 [Online documentation](https://docs.mhaibaraai.me/)
 
 ## ✨ Features
 
@@ -24,7 +24,7 @@ This theme brings together a focused set of capabilities for a better documentat
 ### 🤖 AI-enhanced experience
 
 <div style="padding: 40px 0; display: flex; justify-content: center;">
-<img src="https://docs.mhaibaraai.cn/ai/AiChat.png" alt="AiChat" width="400">
+<img src="https://docs.mhaibaraai.me/ai/AiChat.png" alt="AiChat" width="400">
 </div>
 
 - **AI chat assistant** - Built-in documentation assistant powered by the Vercel AI SDK, with support for multiple LLM providers.
@@ -44,10 +44,10 @@ Agent Skills are an open format that lets AI agents such as Claude Code, Cursor,
 **Install into AI tools with one command:**
 
 ```bash
-npx skills add https://docs.mhaibaraai.cn
+npx skills add https://docs.mhaibaraai.me
 ```
 
-See the [Agent Skills documentation](https://docs.mhaibaraai.cn/docs/getting-started/skills) for details.
+See the [Agent Skills documentation](https://docs.mhaibaraai.me/docs/getting-started/skills) for details.
 
 ### 🧩 Automated documentation
 
@@ -240,11 +240,11 @@ D --> E
 
 - **Flowcharts** (`flowchart`/`graph`) - Show processes and decisions.
 
-![Mermaid flowchart example](https://docs.mhaibaraai.cn/mermaid/mermaid-flowchart.png)
+![Mermaid flowchart example](https://docs.mhaibaraai.me/mermaid/mermaid-flowchart.png)
 
 - **Sequence diagrams** (`sequenceDiagram`) - Show interaction sequences.
 
-![Mermaid sequence diagram example](https://docs.mhaibaraai.cn/mermaid/mermaid-sequence.png)
+![Mermaid sequence diagram example](https://docs.mhaibaraai.me/mermaid/mermaid-sequence.png)
 
 - **Class diagrams** (`classDiagram`) - Show class relationships.
 - **State diagrams** (`stateDiagram`) - Show state transitions.
@@ -291,7 +291,7 @@ export default defineNuxtConfig({
 })
 ```
 
-Default-language content stays in the `content/` root (no prefix, e.g. `/docs`); other languages go into `content/{locale}/` (with prefix, e.g. `/en/docs`). You can also use the official i18n template to get started immediately: `npx nuxi init -t gh:mhaibaraai/movk-nuxt-docs/templates/i18n my-docs`. See the [Internationalization documentation](https://docs.mhaibaraai.cn/en/docs/guide/i18n) for details.
+Default-language content stays in the `content/` root (no prefix, e.g. `/docs`); other languages go into `content/{locale}/` (with prefix, e.g. `/en/docs`). You can also use the official i18n template to get started immediately: `npx nuxi init -t gh:mhaibaraai/movk-nuxt-docs/templates/i18n my-docs`. See the [Internationalization documentation](https://docs.mhaibaraai.me/en/docs/guide/i18n) for details.
 
 ## 🛠️ Development
 
@@ -354,7 +354,7 @@ This project is built on the following open-source projects.
 
 ## Documentation
 
-Visit the [Movk Nuxt Docs documentation](https://docs.mhaibaraai.cn/) for detailed guides and API documentation.
+Visit the [Movk Nuxt Docs documentation](https://docs.mhaibaraai.me/) for detailed guides and API documentation.
 
 ## Credits
 

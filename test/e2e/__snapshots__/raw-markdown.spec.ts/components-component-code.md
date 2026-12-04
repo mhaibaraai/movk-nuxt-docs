@@ -1,7 +1,7 @@
 ---
 title: "ComponentCode"
 description: "用 `::component-code` 调整组件属性，并同步更新可复制的 Vue 示例。"
-canonical_url: "https://docs.mhaibaraai.cn/docs/components/component-code"
+canonical_url: "https://docs.mhaibaraai.me/docs/components/component-code"
 ---
 # ComponentCode
 
@@ -124,4 +124,4 @@ See commit history for [layer/modules/component-docs/runtime/components/Componen
 
 ## Sitemap
 
-See the full [sitemap](https://docs.mhaibaraai.cn/sitemap.md) for all pages.
+See the full [sitemap](https://docs.mhaibaraai.me/sitemap.md) for all pages.

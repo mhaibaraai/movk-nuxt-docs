@@ -294,4 +294,4 @@ For monorepos also mention `[pm] run docs:dev` from the root.
 | Cloudflare | `[pm] run build` | Select the Cloudflare Nitro preset for the target (Pages or Workers) |
 | Static hosting | `[pm] run generate` | Output in `.output/public`; AI Chat and MCP need a server and are unavailable |
 
-Docs: https://docs.mhaibaraai.cn/docs/getting-started/installation, https://docs.mhaibaraai.cn/docs/guide/deployment
+Docs: https://docs.mhaibaraai.me/docs/getting-started/installation, https://docs.mhaibaraai.me/docs/guide/deployment

@@ -1,19 +1,19 @@
 ---
 title: "CommitChangelog"
 description: "用 `:commit-changelog` 展示组件或文件的 GitHub 提交记录，并按版本分组。"
-canonical_url: "https://docs.mhaibaraai.cn/docs/components/commit-changelog"
+canonical_url: "https://docs.mhaibaraai.me/docs/components/commit-changelog"
 ---
 # CommitChangelog
 
 > 用 `:commit-changelog` 展示组件或文件的 GitHub 提交记录，并按版本分组。
 
-`CommitChangelog` 根据文件路径请求 GitHub 提交记录，并按发布版本分组：已发布的提交归入对应版本，尚未发布的归入 `Soon`。站点有 [版本发布页](https://docs.mhaibaraai.cn/docs/guide/pages) 时，版本标签链接到站内页面，否则跳转到 GitHub Release。
+`CommitChangelog` 根据文件路径请求 GitHub 提交记录，并按发布版本分组：已发布的提交归入对应版本，尚未发布的归入 `Soon`。站点有 [版本发布页](https://docs.mhaibaraai.me/docs/guide/pages) 时，版本标签链接到站内页面，否则跳转到 GitHub Release。
 
 该组件不依赖 `componentDocs` 开关，开启 GitHub 集成即可使用。
 
 ## 前置条件
 
-- **仓库信息**：`github.owner`、`github.name`、`github.url` 与 `github.branch` 默认从本地 git remote 推断，推断失败时在 `app/app.config.ts` 中手动填写，见 [app.config 参考](https://docs.mhaibaraai.cn/docs/reference/app-config)
+- **仓库信息**：`github.owner`、`github.name`、`github.url` 与 `github.branch` 默认从本地 git remote 推断，推断失败时在 `app/app.config.ts` 中手动填写，见 [app.config 参考](https://docs.mhaibaraai.me/docs/reference/app-config)
 - **访问令牌**：在环境变量中配置 `NUXT_GITHUB_TOKEN`
 
 ```bash [.env]
@@ -168,7 +168,7 @@ interface CommitChangelogProps {
 
 ## 相关
 
-- [PageLastCommit](https://docs.mhaibaraai.cn/docs/components/page-last-commit)：在页头显示当前页面的最后一次提交
+- [PageLastCommit](https://docs.mhaibaraai.me/docs/components/page-last-commit)：在页头显示当前页面的最后一次提交
 
 ## Changelog
 
@@ -181,4 +181,4 @@ See commit history for [layer/app/components/content/CommitChangelog.vue](https:
 
 ## Sitemap
 
-See the full [sitemap](https://docs.mhaibaraai.cn/sitemap.md) for all pages.
+See the full [sitemap](https://docs.mhaibaraai.me/sitemap.md) for all pages.

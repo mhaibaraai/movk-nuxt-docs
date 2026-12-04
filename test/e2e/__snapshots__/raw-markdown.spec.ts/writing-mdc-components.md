@@ -1,7 +1,7 @@
 ---
 title: "MDC 组件"
 description: "用 MDC 在 Markdown 中插入 Nuxt UI 的提示块、卡片、选项卡和其他组件。"
-canonical_url: "https://docs.mhaibaraai.cn/docs/writing/mdc-components"
+canonical_url: "https://docs.mhaibaraai.me/docs/writing/mdc-components"
 ---
 # MDC 组件
 
@@ -314,4 +314,4 @@ cd my-docs && pnpm dev
 
 ## Sitemap
 
-See the full [sitemap](https://docs.mhaibaraai.cn/sitemap.md) for all pages.
+See the full [sitemap](https://docs.mhaibaraai.me/sitemap.md) for all pages.

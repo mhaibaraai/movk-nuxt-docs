@@ -1,7 +1,7 @@
 ---
 title: "PageLastCommit"
 description: "在文档页显示 Markdown 文件最后一次提交的时间、作者与说明。"
-canonical_url: "https://docs.mhaibaraai.cn/docs/components/page-last-commit"
+canonical_url: "https://docs.mhaibaraai.me/docs/components/page-last-commit"
 ---
 # PageLastCommit
 
@@ -15,7 +15,7 @@ canonical_url: "https://docs.mhaibaraai.cn/docs/components/page-last-commit"
 
 ## 启用条件
 
-与 [CommitChangelog](https://docs.mhaibaraai.cn/docs/components/commit-changelog) 相同，需要 GitHub 集成可用并配置 `NUXT_GITHUB_TOKEN`：
+与 [CommitChangelog](https://docs.mhaibaraai.me/docs/components/commit-changelog) 相同，需要 GitHub 集成可用并配置 `NUXT_GITHUB_TOKEN`：
 
 ```bash [.env]
 NUXT_GITHUB_TOKEN=<your-github-token>
@@ -80,7 +80,7 @@ export default defineAppConfig({
 
 ## 自定义
 
-组件的 props 由文档页自动传入，`showAvatar`、`showMessage` 无法在 Markdown 中设置。需要隐藏头像、提交信息或调整样式时，可在项目中创建同名组件覆盖；`PageLastCommit` 不在 [覆盖契约](https://docs.mhaibaraai.cn/docs/guide/customization) 内，升级时需对照新实现检查。
+组件的 props 由文档页自动传入，`showAvatar`、`showMessage` 无法在 Markdown 中设置。需要隐藏头像、提交信息或调整样式时，可在项目中创建同名组件覆盖；`PageLastCommit` 不在 [覆盖契约](https://docs.mhaibaraai.me/docs/guide/customization) 内，升级时需对照新实现检查。
 
 ## API
 
@@ -116,7 +116,7 @@ interface PageLastCommitProps {
 
 ## 相关
 
-- [CommitChangelog](https://docs.mhaibaraai.cn/docs/components/commit-changelog)：展示组件或源文件的完整提交时间线
+- [CommitChangelog](https://docs.mhaibaraai.me/docs/components/commit-changelog)：展示组件或源文件的完整提交时间线
 
 ## Changelog
 
@@ -129,4 +129,4 @@ See commit history for [layer/app/components/content/PageLastCommit.vue](https:/
 
 ## Sitemap
 
-See the full [sitemap](https://docs.mhaibaraai.cn/sitemap.md) for all pages.
+See the full [sitemap](https://docs.mhaibaraai.me/sitemap.md) for all pages.
