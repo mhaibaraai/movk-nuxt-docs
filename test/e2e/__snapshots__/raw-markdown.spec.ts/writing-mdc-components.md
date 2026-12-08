@@ -64,8 +64,8 @@ canonical_url: "https://docs.mhaibaraai.me/docs/writing/mdc-components"
   ::
 ```
 
-:::
-::
+\:::
+\::
 
 通用的 `callout` 通过 `icon` 与 `color` 自定义外观。所有提示块都接受 [`NuxtLink`](https://nuxt.com/docs/api/components/nuxt-link) 的属性，设置 `to` 后整个提示块可点击：
 
@@ -123,7 +123,7 @@ content/docs/
 
 ，其他语言放在 
 
-content/{locale}/docs/
+content/\{locale}/docs/
 
 ，路由前缀固定为 
 
@@ -167,8 +167,8 @@ github: false
   ::
 ```
 
-:::
-::
+\:::
+\::
 
 ## `Collapsible`
 
@@ -241,7 +241,7 @@ npx nuxi init -t gh:mhaibaraai/movk-nuxt-docs/templates/default my-docs
 cd my-docs && pnpm dev
 ```
 
-::
+\::
 
 ````text
 :::
@@ -301,7 +301,7 @@ cd my-docs && pnpm dev
 :icon{name="i-simple-icons-nuxtdotjs" class="size-6"} :icon{name="i-lucide-book-open" class="size-6"}
 ````
 
-::
+\::
 
 ## `Kbd`
 

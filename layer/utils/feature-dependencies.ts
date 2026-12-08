@@ -6,7 +6,7 @@ type OptionalFeature = 'aiChat' | 'componentDocs' | 'mermaid' | 'a11y'
 
 /** 默认关闭的功能以 optional peer 形式声明依赖，启用时由使用方安装 */
 const FEATURE_PACKAGES: Record<OptionalFeature, string[]> = {
-  aiChat: ['ai', '@ai-sdk/openai', '@ai-sdk/vue', '@comark/vue', '@shikijs/engine-javascript', '@shikijs/langs', '@shikijs/themes'],
+  aiChat: ['ai', '@ai-sdk/openai', '@ai-sdk/vue', '@comark/vue', '@comark/plugin-shiki', '@shikijs/engine-javascript', '@shikijs/langs', '@shikijs/themes'],
   componentDocs: ['nuxt-component-meta', 'vue-component-meta', 'prettier'],
   mermaid: ['mermaid', 'dompurify'],
   a11y: ['@nuxt/a11y']

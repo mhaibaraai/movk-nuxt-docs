@@ -5,7 +5,7 @@ canonical_url: "https://docs.mhaibaraai.me/docs/components/component-example"
 ---
 # ComponentExample
 
-> 用 `:component-example` 在文档中展示 Vue 示例的实时预览和高亮源码。
+> 用 \`:component-example\` 在文档中展示 Vue 示例的实时预览和高亮源码。
 
 `ComponentExample` 渲染一个示例组件的实时预览，并在下方展示该示例文件的源码。源码在构建期读取，与预览始终一致。
 

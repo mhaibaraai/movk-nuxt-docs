@@ -5,7 +5,7 @@ canonical_url: "https://docs.mhaibaraai.me/docs/components/component-props"
 ---
 # ComponentProps
 
-> 用 `:component-props` 从组件元数据生成 Props 表格，展示类型、默认值和说明。
+> 用 \`:component-props\` 从组件元数据生成 Props 表格，展示类型、默认值和说明。
 
 `ComponentProps` 读取组件的 `defineProps` 定义，把每个 prop 的名称、默认值、类型和 JSDoc 说明渲染为表格。
 
@@ -113,7 +113,7 @@ defineProps<Props>()
 > 
 > ，例如 
 > 
-> componentMeta: { include: ['app/components/TestApi.vue'] }
+> componentMeta: \{ include: \['app/components/TestApi.vue'\] }
 > 
 > 。
 > 

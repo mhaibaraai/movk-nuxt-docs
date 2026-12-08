@@ -5,7 +5,7 @@ canonical_url: "https://docs.mhaibaraai.me/docs/components/component-emits"
 ---
 # ComponentEmits
 
-> 用 `:component-emits` 根据 `defineEmits` 展示事件名称、参数和说明。
+> 用 \`:component-emits\` 根据 \`defineEmits\` 展示事件名称、参数和说明。
 
 `ComponentEmits` 读取组件的 `defineEmits` 类型，渲染事件名、参数签名与说明。
 

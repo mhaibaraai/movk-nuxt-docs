@@ -1,7 +1,7 @@
 {
   "name": "movk-nuxt-docs-template-module",
   "type": "module",
-  "packageManager": "pnpm@12.23.0",
+  "packageManager": "pnpm@12.26.0",
   "engines": {
     "node": "^22.22.3 || ^24.15.0 || >=26.0.0"
   },
@@ -24,6 +24,6 @@
     "@nuxt/eslint": "^1.17.0",
     "eslint": "^10.15.0",
     "typescript": "^6.0.3",
-    "vue-tsc": "^3.3.14"
+    "vue-tsc": "^3.4.1"
   }
 }

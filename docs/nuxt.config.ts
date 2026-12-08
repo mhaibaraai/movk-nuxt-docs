@@ -136,7 +136,7 @@ export default defineNuxtConfig({
     optimizeDeps: {
       include: [
         '@comark/vue',
-        '@comark/vue/plugins/highlight',
+        '@comark/plugin-shiki',
         '@movk/core',
         '@unhead/schema-org/vue',
         'shiki-transformer-color-highlight'

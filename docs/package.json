@@ -9,8 +9,9 @@
   "dependencies": {
     "@ai-sdk/openai": "^4.0.130",
     "@ai-sdk/vue": "^4.0.191",
-    "@comark/vue": "^0.9.2",
-    "@fontsource/noto-serif-sc": "^5.3.1",
+    "@comark/plugin-shiki": "^0.10.0",
+    "@comark/vue": "^0.10.0",
+    "@fontsource/noto-serif-sc": "^5.3.2",
     "@movk/nuxt-docs": "workspace:*",
     "@nuxt/a11y": "^1.0.0-alpha.1",
     "@nuxt/content": "^3.17.0",
@@ -19,20 +20,20 @@
     "@shikijs/engine-javascript": "^4.6.0",
     "@shikijs/langs": "^4.6.0",
     "@shikijs/themes": "^4.6.0",
-    "agents": "0.34.0",
+    "agents": "0.35.0",
     "ai": "^7.1.1",
-    "dompurify": "^3.5.0",
-    "mermaid": "^12.3.0",
+    "dompurify": "^3.5.1",
+    "mermaid": "^12.4.1",
     "nuxt": "^4.7.1",
     "nuxt-component-meta": "^0.19.0",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.2",
     "tailwindcss": "^4.3.5",
-    "vue-component-meta": "^3.3.14"
+    "vue-component-meta": "^3.4.1"
   },
   "devDependencies": {
     "eslint-plugin-better-tailwindcss": "^4.11.0",
     "nuxtseo-layer-devtools": "^6.0.2",
     "nuxtseo-devtools-host": "^1.0.3",
-    "wrangler": "4.168.0"
+    "wrangler": "4.171.0"
   }
 }
