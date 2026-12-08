@@ -1,4 +1,3 @@
-[![Movk Nuxt Docs OG](https://docs.mhaibaraai.me/_og/s/o_255d4693fb224207.png)](https://docs.mhaibaraai.me/)
 [![Movk Nuxt Docs](https://docs.mhaibaraai.me/og-image.png)](https://docs.mhaibaraai.me/)
 
 [![English README](https://img.shields.io/badge/README-English-00DC82?style=flat&colorA=020420)](./README.en.md)

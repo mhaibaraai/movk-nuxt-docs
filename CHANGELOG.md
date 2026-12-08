@@ -1,5 +1,18 @@
 # 📋 Changelog
 
+## [3.0.9](https://github.com/mhaibaraai/movk-nuxt-docs/compare/v3.0.8...v3.0.9) (2026-12-08)
+
+### 🐛 Bug Fixes
+
+* **ai-chat:** 修复 @comark/vue 0.10 高亮插件与锁文件 ([2f83ab7](https://github.com/mhaibaraai/movk-nuxt-docs/commit/2f83ab7c751bd39ca50f2ce77e9a3ab517339305))
+
+### 🔧 Chores
+
+* **deps:** update ai sdk ([95655dc](https://github.com/mhaibaraai/movk-nuxt-docs/commit/95655dcb8530692f357047efc0ecc4f6269ec90e))
+* **deps:** update all non-major dependencies ([111df7c](https://github.com/mhaibaraai/movk-nuxt-docs/commit/111df7c52f168637fea7ed1a74359be6deda089a))
+* **deps:** update nuxt ([2e019ec](https://github.com/mhaibaraai/movk-nuxt-docs/commit/2e019ec2fdcc1bec0ff81b8b948888aecbf80c8f))
+* 迁移站点与文档域名至 mhaibaraai.me ([fdaf722](https://github.com/mhaibaraai/movk-nuxt-docs/commit/fdaf722181bf6387f1681224647fef1bd1ec1415))
+
 ## [3.0.8](https://github.com/mhaibaraai/movk-nuxt-docs/compare/v3.0.7...v3.0.8) (2026-11-27)
 
 ### 🐛 Bug Fixes
