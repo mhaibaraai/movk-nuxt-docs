@@ -226,7 +226,7 @@ export default defineAppConfig({
 | `movkNuxtDocs.componentDocs` | `false` | `nuxt-component-meta vue-component-meta prettier` |
 | `movkNuxtDocs.mermaid` | `false` | `mermaid dompurify` |
 | `movkNuxtDocs.a11y` | `false` | `@nuxt/a11y` |
-| `aiChat.enabled` | `true` when `AI_API_KEY` is set at build time | `ai @ai-sdk/openai @ai-sdk/vue @comark/vue @shikijs/engine-javascript @shikijs/langs @shikijs/themes` |
+| `aiChat.enabled` | `true` when `AI_API_KEY` is set at build time | `ai @ai-sdk/openai @ai-sdk/vue @comark/vue @comark/plugin-shiki @shikijs/engine-javascript @shikijs/langs @shikijs/themes` |
 
 A missing package fails the build with the exact install command. AI Chat requires MCP; do not set `mcp: false` while AI Chat is enabled.
 

@@ -114,8 +114,8 @@ export default defineNuxtModule<AiChatModuleOptions>({
         '@movk/nuxt-docs > @shikijs/core',
         '@movk/nuxt-docs > @shikijs/engine-javascript'
       )
-      // @comark/vue 由 AiMarkdown.client.ts 引入，裸模块名经虚拟模块发现后无法从消费方根目录解析
-      cfg.optimizeDeps.exclude.push('@comark/vue', '@comark/vue/plugins/highlight')
+      // @comark/vue 与 @comark/plugin-shiki 由 AiMarkdown.client.ts 引入，裸模块名经虚拟模块发现后无法从消费方根目录解析
+      cfg.optimizeDeps.exclude.push('@comark/vue', '@comark/plugin-shiki')
     })
 
     nuxt.options.runtimeConfig.aiChat = {

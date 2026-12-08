@@ -9,6 +9,7 @@
   "dependencies": {
     "@ai-sdk/openai": "^4.0.130",
     "@ai-sdk/vue": "^4.0.191",
+    "@comark/plugin-shiki": "^0.10.0",
     "@comark/vue": "^0.10.0",
     "@fontsource/noto-serif-sc": "^5.3.2",
     "@movk/nuxt-docs": "workspace:*",

@@ -13,7 +13,7 @@ describe('findMissingFeaturePackages', () => {
     const features = resolveFeatures({ componentDocs: true, a11y: true }, { enabled: true })
     const missing = findMissingFeaturePackages(features, installed(['ai', 'prettier']))
     expect(missing).toEqual([
-      { feature: 'aiChat', packages: ['@ai-sdk/openai', '@ai-sdk/vue', '@comark/vue', '@shikijs/engine-javascript', '@shikijs/langs', '@shikijs/themes'] },
+      { feature: 'aiChat', packages: ['@ai-sdk/openai', '@ai-sdk/vue', '@comark/vue', '@comark/plugin-shiki', '@shikijs/engine-javascript', '@shikijs/langs', '@shikijs/themes'] },
       { feature: 'componentDocs', packages: ['nuxt-component-meta', 'vue-component-meta'] },
       { feature: 'a11y', packages: ['@nuxt/a11y'] }
     ])
