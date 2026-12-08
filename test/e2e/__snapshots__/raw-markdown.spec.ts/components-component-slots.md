@@ -5,7 +5,7 @@ canonical_url: "https://docs.mhaibaraai.me/docs/components/component-slots"
 ---
 # ComponentSlots
 
-> 用 `:component-slots` 根据 `defineSlots` 展示插槽名称、参数类型和说明。
+> 用 \`:component-slots\` 根据 \`defineSlots\` 展示插槽名称、参数类型和说明。
 
 `ComponentSlots` 读取组件的 `defineSlots` 类型，渲染插槽名、作用域参数类型与说明。
 

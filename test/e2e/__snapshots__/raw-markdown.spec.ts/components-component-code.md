@@ -5,7 +5,7 @@ canonical_url: "https://docs.mhaibaraai.me/docs/components/component-code"
 ---
 # ComponentCode
 
-> 用 `::component-code` 调整组件属性，并同步更新可复制的 Vue 示例。
+> 用 \`::component-code\` 调整组件属性，并同步更新可复制的 Vue 示例。
 
 `ComponentCode` 不需要单独的示例文件：在 frontmatter 中给出组件名与初始 props，即可得到可交互的预览和对应的 Vue 代码。
 
