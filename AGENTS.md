@@ -26,7 +26,7 @@ pnpm docs:reference            # 从 nuxt.schema.ts 生成 app.config 参考
 - **可选功能** — 开关由 `layer/utils/features.ts` 统一解析。默认开启的功能放 `dependencies`，默认关闭的功能用 optional peer，启用但缺失依赖时在构建期报错。关闭后提供空实现并从 tsconfig 排除，在 `test/fixtures/features-off` 验证。
 - **组件** — 仅在 Markdown 使用的 Nuxt UI 组件由 `layer/modules/content-components.ts` 补扫。按包名注册组件的模块加入 `layer/modules/component-docs/index.ts` 中的 `COMPONENT_META_DEFAULTS.exclude`。`vite:extendConfig` 会为嵌套依赖补上 `@movk/nuxt-docs > ` 前缀。
 - **代理发现** — `nuxt-agent-discovery` 负责 Markdown 协商、`/raw/**.md`、`/sitemap.md` 和 `/.well-known/*`。依赖 `rootDir` 的配置须在该模块前写入。Markdown 转换和 MCP 服务卡片补全见 `layer/server/plugins/agent-discovery.ts`，首页 Markdown 由 `layer/server/routes/raw/index.md.get.ts` 提供。
-- **Agent Skills** — `docs/skills/{name}/SKILL.md` 发布到 `/.well-known/skills/`。目录名与 frontmatter 的 `name` 一致，使用不超过 64 字符且无连续连字符的 kebab-case，`description` 写明触发词。
+- Agent Skills 在 `mhaibaraai/skills` 维护。在该仓库运行 `pnpm generate` 同步本站的 `docs/prepare-skills.mjs`，不要手改生成文件。
 - **AI Chat** — `layer/modules/ai-chat/` 通过 MCP 调用文档工具。模型优先使用已注册的 provider，其次是 `AI_BASE_URL` 对应的 OpenAI 兼容端点，最后走 AI Gateway。
 - **上游同步** — 基准 SHA、流程和组件差异见 [UPSTREAM.md](UPSTREAM.md)。
 

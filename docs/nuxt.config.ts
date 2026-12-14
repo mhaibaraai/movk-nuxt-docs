@@ -1,5 +1,6 @@
 import pkg from '../package.json'
 import docsPkg from './package.json'
+import prepareSkills, { skillsDir } from './prepare-skills.mjs'
 
 const chatModel = process.env.NUXT_PUBLIC_AI_CHAT_MODEL || 'cloudflare/@cf/qwen/qwen3.8-27b'
 const localD1Id = '00000000-0000-0000-0000-000000000000'
@@ -126,6 +127,8 @@ export default defineNuxtConfig({
   },
 
   routeRules: Object.fromEntries([
+    ['/.well-known/skills/create-docs/**', { redirect: '/.well-known/skills/movk-nuxt-docs/**' }],
+    ['/.well-known/skills/review-docs/**', { redirect: '/.well-known/skills/movk-review-docs/**' }],
     ...redirectRules(sectionRedirects, 302),
     ...redirectRules(legacyRedirects, 301)
   ]),
@@ -144,7 +147,12 @@ export default defineNuxtConfig({
     }
   },
 
+  hooks: {
+    'modules:before': prepareSkills
+  },
+
   agentDiscovery: {
+    skills: { dir: skillsDir },
     llms: {
       details: ['Chinese docs live under /docs and English docs under /en/docs. Append .md to any page URL to get its Markdown.']
     },

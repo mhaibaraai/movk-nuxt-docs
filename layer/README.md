@@ -34,12 +34,12 @@
 
 ### AI 助手 Skill
 
-Agent Skills 是一种开放格式，允许 AI 代理（Claude Code、Cursor、Windsurf 等）自动发现并加载文档站的专属工作流。Movk Nuxt Docs 将 `skills/` 目录下的所有技能自动发布到 `/.well-known/skills/` 端点。
+Agent Skills 是一种开放格式，允许 AI 代理（Claude Code、Cursor、Windsurf 等）自动发现并加载文档站的专属工作流。Movk Nuxt Docs 默认扫描 `skills/`，将有效技能自动发布到 `/.well-known/skills/` 端点。
 
 **内置技能：**
 
-- `create-docs` - 为任意项目生成基于 Movk Nuxt Docs 的完整文档网站
-- `review-docs` - 审查文档质量，检查清晰度、SEO 和技术正确性
+- `movk-nuxt-docs` - 为任意项目生成基于 Movk Nuxt Docs 的完整文档网站
+- `movk-review-docs` - 审查文档质量，检查清晰度、SEO 和技术正确性
 
 **一键安装到 AI 工具：**
 

@@ -6,8 +6,9 @@ for (const [path, pattern, mime, body] of [
   ['/sitemap.md', '/sitemap.md', 'text/markdown', /\p{Script=Han}/u],
   ['/llms.txt', '/llms.txt', 'text/plain', /\p{Script=Han}/u],
   ['/llms-full.txt', '/llms-full.txt', 'text/plain', /\p{Script=Han}/u],
-  ['/.well-known/skills/create-docs/SKILL.md', '/.well-known/skills/:skill/*.md', 'text/markdown', /创建文档/],
-  ['/.well-known/skills/index.json', '/.well-known/skills/index.json', 'application/json', /create-docs/]
+  ['/.well-known/skills/movk-nuxt-docs/SKILL.md', '/.well-known/skills/:skill/*.md', 'text/markdown', /创建文档/],
+  ['/.well-known/skills/movk-review-docs/SKILL.md', '/.well-known/skills/:skill/*.md', 'text/markdown', /审查文档/],
+  ['/.well-known/skills/index.json', '/.well-known/skills/index.json', 'application/json', /movk-nuxt-docs/]
 ] as const) {
   test(`Cloudflare 静态文件显式声明 UTF-8 ${path}`, async ({ request }) => {
     // 本地 Wrangler 会自动补字符集，线上静态资源需要构建产物中的显式规则。
@@ -23,6 +24,18 @@ for (const [path, pattern, mime, body] of [
     const head = await request.head(path)
     expect(head.status()).toBe(200)
     expect(head.headers()['content-type']).toBe(contentType)
+  })
+}
+
+for (const [legacy, current] of [
+  ['create-docs', 'movk-nuxt-docs'],
+  ['review-docs', 'movk-review-docs']
+] as const) {
+  test(`旧技能地址指向当前入口 ${legacy}`, async ({ request }) => {
+    const response = await request.get(`/.well-known/skills/${legacy}/SKILL.md`)
+    expect(response.status()).toBe(200)
+    expect(new URL(response.url()).pathname).toBe(`/.well-known/skills/${current}/SKILL.md`)
+    expect(await response.text()).toContain(`name: ${current}`)
   })
 }
 

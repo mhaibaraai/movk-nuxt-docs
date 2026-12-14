@@ -67,3 +67,5 @@ Temporary Items
 coverage
 test-results
 playwright-report
+
+/docs/.agent-skills/

@@ -33,12 +33,12 @@ This theme brings together a focused set of capabilities for a better documentat
 
 ### AI agent skills
 
-Agent Skills are an open format that lets AI agents such as Claude Code, Cursor, and Windsurf discover and load site-specific workflows. Movk Nuxt Docs automatically publishes every skill in the `skills/` directory through `/.well-known/skills/` endpoints.
+Agent Skills are an open format that lets AI agents such as Claude Code, Cursor, and Windsurf discover and load site-specific workflows. Movk Nuxt Docs scans `skills/` by default and publishes valid skills through `/.well-known/skills/` endpoints.
 
 **Built-in skills:**
 
-- `create-docs` - Generate a complete documentation site based on Movk Nuxt Docs for any project.
-- `review-docs` - Review documentation quality, clarity, SEO, and technical correctness.
+- `movk-nuxt-docs` - Generate a complete documentation site based on Movk Nuxt Docs for any project.
+- `movk-review-docs` - Review documentation quality, clarity, SEO, and technical correctness.
 
 **Install into AI tools with one command:**
 
@@ -46,7 +46,7 @@ Agent Skills are an open format that lets AI agents such as Claude Code, Cursor,
 npx skills add https://docs.mhaibaraai.me
 ```
 
-See the [Agent Skills documentation](https://docs.mhaibaraai.me/docs/getting-started/skills) for details.
+See the [Agent Skills documentation](https://docs.mhaibaraai.me/en/docs/ai/skills) for details.
 
 ### 🧩 Automated documentation
 
