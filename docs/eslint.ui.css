@@ -1,0 +1,5 @@
+/* eslint-plugin-better-tailwindcss@4.12+ 改用 enhanced-resolve 内置 tsconfig 解析，
+   会先命中 @nuxt/ui/package.json 的 imports["#build/ui.css"]（静态默认主题），
+   绕过 tsconfig paths 里的 #build/*。显式补齐构建生成的 ui.css 以包含自定义颜色。 */
+@import "./.nuxt/movk-nuxt-docs.css";
+@import "./.nuxt/ui.css";

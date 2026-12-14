@@ -3,7 +3,7 @@ import nuxtUI from '@nuxt/ui/eslint'
 
 const resolvePath = path => fileURLToPath(new URL(path, import.meta.url))
 const [config] = nuxtUI({
-  entryPoint: resolvePath('./.nuxt/movk-nuxt-docs.css'),
+  entryPoint: resolvePath('./eslint.ui.css'),
   files: ['{layer,docs}/app/**/*.vue', 'layer/modules/**/*.vue', '{layer,docs}/app/app.config.ts'],
   colors: { primary: 'vermilion', neutral: 'paper' },
   rules: {
@@ -19,7 +19,7 @@ export default {
     'better-tailwindcss': {
       ...config.settings['better-tailwindcss'],
       cwd: resolvePath('.'),
-      // Nuxt UI 的样式通过 #build/ui.css 引入生成的颜色和工具类。
+      // 供 Tailwind CSS 解析项目路径别名；#build/ui.css 由 eslint.ui.css 显式补齐。
       tsconfig: resolvePath('./.nuxt/tsconfig.app.json')
     }
   },
