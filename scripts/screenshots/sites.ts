@@ -11,7 +11,7 @@ interface Site {
 }
 
 const SITES: Site[] = [
-  { slug: 'mhaibaraai-cn', url: 'https://mhaibaraai.me' },
+  { slug: 'mhaibaraai-me', url: 'https://mhaibaraai.me' },
   { slug: 'movk-core', url: 'https://core.mhaibaraai.me' },
   { slug: 'movk-nuxt', url: 'https://nuxt.mhaibaraai.me' },
   { slug: 'movk-maplibre', url: 'https://maplibre.mhaibaraai.me' },
