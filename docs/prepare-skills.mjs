@@ -19,7 +19,9 @@ export async function loadPage(local, id, request, path, token = process.env.GIT
   }
   if (path) {
     const raw = `https://raw.githubusercontent.com/mhaibaraai/skills/main/skills/${path}`
-    const page = await request(raw, { signal: AbortSignal.timeout(15000) })
+    const page = await request(raw, {
+      signal: AbortSignal.timeout(15000)
+    })
     if (page.ok) {
       const bytes = Buffer.from(await page.arrayBuffer())
       if (blobId(bytes) === id) return bytes
